@@ -1,10 +1,28 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      (function() {
+        try {
+          var _origFetch = window.fetch;
+          var _currentFetch = _origFetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() { return _currentFetch; },
+            set: function(v) { _currentFetch = v; },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {}
+      })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Darane Shivanganam | Advertisement Director &amp; Filmmaker in Erode</title>
     
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="shortcut icon" href="./favicon.svg" />
+
     <!-- Meta Tags -->
     <meta name="description" content="Darane Shivanganam is an Advertisement Director and Filmmaker in Erode, Tamil Nadu, creating cinematic advertisements, brand films, social media reels and commercial video productions." />
     <meta name="keywords" content="Advertisement Director Erode, Filmmaker Erode, Ad Film Director Erode, Video Director Tamil Nadu, Commercial Director, Reel Director Erode, Commercial Video Production, Cinematic Advertisements, Brand Films, Social Media Reels, Script Writing, Storyboard, Cinematography, Acting Direction" />
@@ -43,10 +61,17 @@
           "@type": "Person",
           "@id": "https://darane148.github.io/darane_portfolio/#person",
           "name": "Darane Shivanganam",
-          "jobTitle": "Advertisement Director & Filmmaker",
-          "description": "Advertisement Director and Filmmaker specializing in cinematic advertisements, commercial video production, storytelling, script writing, direction and branded content.",
+          "alternateName": ["Darane", "Darane Shiva", "Darane Shivakumar"],
+          "jobTitle": "Advertisement Director & Shoot Coordinator",
+          "description": "Advertisement Director and Shoot Coordinator at Twinkle Media, and Filmmaker based in Erode, Tamil Nadu, specializing in cinematic advertisements, brand films, commercial video production, storytelling, script writing, direction, and storyboard.",
           "url": "https://darane148.github.io/darane_portfolio/",
           "image": "https://darane148.github.io/darane_portfolio/darane.png",
+          "telephone": "+919361304533",
+          "email": "daraneshivakumar@gmail.com",
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Twinkle Media"
+          },
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "3PXM+7HJ Kollankoil",
@@ -55,20 +80,25 @@
             "addressCountry": "India"
           },
           "knowsAbout": [
-            "Advertisement Direction",
-            "Filmmaking",
-            "Commercial Video Production",
-            "Cinematic Advertisements",
-            "Brand Films",
-            "Social Media Reels",
+            "Storytelling",
+            "Visualization",
+            "Cinematography",
+            "Shot Vision / Coverage Planning",
+            "Acting Direction",
+            "Editing Sense",
+            "Color & Mood",
+            "Sound Design",
+            "Marketing",
             "Script Writing",
             "Storyboard",
-            "Cinematography",
-            "Acting Direction"
+            "Creative Direction",
+            "Advertisement Film Direction",
+            "Commercial Video Production"
           ],
           "sameAs": [
             "https://www.instagram.com/daraneshiva_creator/",
-            "https://www.linkedin.com/in/darane/"
+            "https://www.linkedin.com/in/darane/",
+            "https://www.facebook.com/profile.php?id=61559553449172"
           ]
         },
         {
@@ -76,7 +106,7 @@
           "@id": "https://darane148.github.io/darane_portfolio/#website",
           "url": "https://darane148.github.io/darane_portfolio/",
           "name": "Darane Shivanganam | Advertisement Director & Filmmaker in Erode",
-          "description": "Darane Shivanganam is an Advertisement Director and Filmmaker in Erode, Tamil Nadu, creating cinematic advertisements, brand films, social media reels and commercial video productions."
+          "description": "Darane Shivanganam is an Advertisement Director, Shoot Coordinator at Twinkle Media, and Filmmaker in Erode, Tamil Nadu, creating cinematic advertisements, brand films, social media reels and commercial video productions."
         }
       ]
     }

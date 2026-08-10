@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, MapPin, Phone, Send, Check, Clapperboard, Film, Sparkles, Instagram, Linkedin, MessageCircle, Loader2, Zap } from 'lucide-react';
+import { Mail, MapPin, Phone, Send, Check, Clapperboard, Film, Sparkles, Instagram, Linkedin, Facebook, MessageCircle, Loader2, Zap } from 'lucide-react';
 import { Reveal } from './Reveal';
 
 export const ContactSection: React.FC = () => {
@@ -233,6 +233,21 @@ export const ContactSection: React.FC = () => {
                   <div>
                     <div className="font-mono text-[10px] uppercase text-white/50">LinkedIn Profile</div>
                     <span className="font-medium text-white">in/darane</span>
+                  </div>
+                </a>
+
+                <a
+                  href="https://www.facebook.com/profile.php?id=61559553449172"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center gap-3.5 text-sm text-white/90 hover:text-white transition-all p-3.5 rounded-2xl glass-card cursor-pointer"
+                >
+                  <div className="p-2 rounded-xl bg-blue-600/20 text-blue-400 border border-blue-500/30 group-hover:bg-blue-600/30 transition-colors">
+                    <Facebook size={18} />
+                  </div>
+                  <div>
+                    <div className="font-mono text-[10px] uppercase text-white/50">Facebook Profile</div>
+                    <span className="font-medium text-white">Darane Shivanganam</span>
                   </div>
                 </a>
 

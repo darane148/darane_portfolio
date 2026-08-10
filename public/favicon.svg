@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="sunGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFAE19" />
+      <stop offset="100%" stop-color="#F57C00" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Golden Amber Circular Sun Emblem -->
+  <circle cx="256" cy="210" r="175" fill="url(#sunGradient)" />
+  
+  <!-- Silhouette Group -->
+  <g fill="#0A0A0A" stroke="#0A0A0A">
+    <!-- Megaphone -->
+    <!-- Cone -->
+    <path d="M 115 168 L 195 130 L 210 185 L 115 168 Z" />
+    <!-- Megaphone handle -->
+    <path d="M 160 178 L 152 210 L 170 205 L 175 174 Z" />
+    <!-- Soundwaves/Horn opening -->
+    <ellipse cx="115" cy="168" rx="8" ry="18" />
+    <path d="M 92 145 C 75 160 75 178 92 192" fill="none" stroke-width="12" stroke-linecap="round" />
+    <path d="M 72 130 C 48 155 48 183 72 208" fill="none" stroke-width="12" stroke-linecap="round" />
+
+    <!-- Director's Folding Chair -->
+    <!-- Canvas Backrest -->
+    <rect x="210" y="115" width="130" height="48" rx="4" />
+    <!-- Backrest Frame Poles -->
+    <rect x="198" y="95" width="14" height="130" rx="5" />
+    <rect x="338" y="95" width="14" height="130" rx="5" />
+    
+    <!-- Armrests -->
+    <path d="M 175 190 H 222 V 204 H 175 Z" />
+    <path d="M 328 190 H 375 V 204 H 328 Z" />
+    
+    <!-- Canvas Seat -->
+    <rect x="192" y="215" width="166" height="20" rx="4" />
+    
+    <!-- Scissor Legs Cross (X-Legs) -->
+    <path d="M 205 235 L 340 375 H 360 L 225 235 Z" />
+    <path d="M 345 235 L 210 375 H 190 L 325 235 Z" />
+    
+    <!-- Footrest crossbar -->
+    <rect x="210" y="325" width="130" height="14" rx="4" />
+    
+    <!-- Base feet -->
+    <rect x="175" y="370" width="55" height="14" rx="4" />
+    <rect x="320" y="370" width="55" height="14" rx="4" />
+  </g>
+  
+  <!-- Text: film DIRECTOR -->
+  <text x="256" y="442" text-anchor="middle" font-family="'Inter', system-ui, -apple-system, sans-serif" font-weight="900" font-size="52" fill="#FFFFFF" letter-spacing="3">film</text>
+  <text x="256" y="482" text-anchor="middle" font-family="'Inter', system-ui, -apple-system, sans-serif" font-weight="800" font-size="30" fill="#FFAE19" letter-spacing="8">DIRECTOR</text>
+</svg>
