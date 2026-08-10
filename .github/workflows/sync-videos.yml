@@ -1,0 +1,33 @@
+name: Synchronize Portfolio Content Database
+
+on:
+  schedule:
+    - cron: '0 * * * *' # Run automatically every 60 minutes
+  workflow_dispatch: # Allow manual trigger from GitHub UI
+
+jobs:
+  sync-database:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code Repository
+        uses: actions/checkout@v3
+
+      - name: Setup Node.js Environment
+        uses: actions/setup-node@v3
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install Project Dependencies
+        run: npm ci
+
+      - name: Run Content Scraper Pipeline
+        run: npx tsx scripts/syncRunner.ts
+
+      - name: Commit & Push Updated Database
+        run: |
+          git config --global user.name 'Portfolio Sync Bot'
+          git config --global user.email 'bot@portfolio.internal'
+          git add data/videos.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "auto-sync: update videos portfolio database [skip ci]" && git push)
