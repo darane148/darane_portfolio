@@ -19,6 +19,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
     { name: 'Journey', href: '#about' },
     { name: 'Resume', href: '#resume' },
     { name: 'Screenplays', href: '#upcoming', badge: '3' },
+    { name: 'Journal', href: '#journal', badge: 'New' },
     { name: 'Contact', href: '#contact' },
   ];
 

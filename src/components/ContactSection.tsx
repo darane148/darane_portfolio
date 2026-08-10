@@ -70,7 +70,7 @@ export const ContactSection: React.FC = () => {
 
 
   return (
-    <div className="relative z-10 w-full pt-20 sm:pt-24 pb-12 px-5 sm:px-8 md:px-12 max-w-7xl mx-auto h-full my-auto overflow-y-auto custom-scrollbar">
+    <div className="relative z-10 w-full pt-20 sm:pt-24 pb-16 px-5 sm:px-8 md:px-12 max-w-7xl mx-auto min-h-screen flex flex-col justify-start">
       {/* Header */}
       <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between border-b border-white/15 pb-8 mb-12">
         <div>

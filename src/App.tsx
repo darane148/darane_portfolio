@@ -5,6 +5,7 @@ import { SectionOne } from './components/SectionOne';
 import { SectionTwo } from './components/SectionTwo';
 import { ResumeSection } from './components/ResumeSection';
 import { UpcomingSection } from './components/UpcomingSection';
+import { JournalSection } from './components/JournalSection';
 import { ContactSection } from './components/ContactSection';
 import { CinematicSection } from './components/CinematicSection';
 import { playCinematicWoosh } from './utils/audioUtils';
@@ -47,7 +48,7 @@ export default function App() {
 
   // Cinematic section snap audio cues (Soft Woosh)
   useEffect(() => {
-    const sectionIds = ['landing', 'about', 'resume', 'upcoming', 'contact'];
+    const sectionIds = ['landing', 'about', 'resume', 'upcoming', 'journal', 'contact'];
     const container = document.getElementById('main-scroll-container');
     
     let isInitialRender = true;
@@ -93,7 +94,7 @@ export default function App() {
         {/* Cinematic Scroll Snap Container */}
         <main
           id="main-scroll-container"
-          className="w-full h-screen overflow-y-scroll snap-y snap-mandatory scroll-smooth custom-scrollbar"
+          className="w-full h-screen overflow-y-auto snap-y scroll-smooth custom-scrollbar"
         >
           {/* Section 1 — Landing */}
           <CinematicSection id="landing">
@@ -115,7 +116,12 @@ export default function App() {
             <UpcomingSection />
           </CinematicSection>
 
-          {/* Section 5 — Contact & Pitch Submissions */}
+          {/* Section 5 — Journal & Insights */}
+          <CinematicSection id="journal">
+            <JournalSection />
+          </CinematicSection>
+
+          {/* Section 6 — Contact & Pitch Submissions */}
           <CinematicSection id="contact">
             <ContactSection />
           </CinematicSection>

@@ -11,7 +11,7 @@ export const SectionTwo: React.FC<SectionTwoProps> = ({ onOpenConsultation }) =>
 
   return (
     <>
-      <div className="relative z-10 w-full pt-20 sm:pt-24 pb-12 px-5 sm:px-8 md:px-12 flex flex-col justify-between max-w-7xl mx-auto h-full my-auto overflow-y-auto custom-scrollbar">
+      <div className="relative z-10 w-full pt-20 sm:pt-24 pb-16 px-5 sm:px-8 md:px-12 flex flex-col justify-between max-w-7xl mx-auto min-h-screen">
         {/* Top row */}
         <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between w-full">
           {/* Left - Glass Badge */}
