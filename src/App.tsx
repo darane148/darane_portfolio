@@ -116,14 +116,14 @@ export default function App() {
             <UpcomingSection />
           </CinematicSection>
 
-          {/* Section 5 — Journal & Insights */}
-          <CinematicSection id="journal">
-            <JournalSection />
-          </CinematicSection>
-
-          {/* Section 6 — Contact & Pitch Submissions */}
+          {/* Section 5 — Contact & Pitch Submissions */}
           <CinematicSection id="contact">
             <ContactSection />
+          </CinematicSection>
+
+          {/* Section 6 — Journal & Insights */}
+          <CinematicSection id="journal">
+            <JournalSection />
           </CinematicSection>
         </main>
       </div>
