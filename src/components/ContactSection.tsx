@@ -82,14 +82,17 @@ export const ContactSection: React.FC = () => {
           </Reveal>
           <Reveal delay={200}>
             <h2 className="text-4xl sm:text-5xl font-normal tracking-tight text-white drop-shadow-lg">
-              Connect With Darane
+              Contact Darane Shivanganam
             </h2>
+            <p className="font-mono text-xs uppercase tracking-[0.15em] text-amber-300 mt-2">
+              Advertisement Director &amp; Commercial Video Production in Erode, Tamil Nadu
+            </p>
           </Reveal>
         </div>
 
         <Reveal delay={300}>
           <p className="max-w-md text-sm sm:text-base text-white/80 leading-relaxed drop-shadow-md">
-            Passionate about video editing, scriptwriting, in-depth research, and continuous exploration through travel. A fast learner at heart—but above all, someone who views cinema and film direction with deep love and lifelong dedication.
+            Looking for cinematic advertisements, brand films, social media reels, or commercial video production in Erode? Reach out to Darane Shivanganam for script writing, direction, storyboarding, and creative visual execution.
           </p>
         </Reveal>
       </div>
@@ -282,10 +285,12 @@ export const ContactSection: React.FC = () => {
                       onChange={(e) => setFormData({ ...formData, regarding: e.target.value })}
                       className="w-full rounded-xl glass-input px-4 py-3 text-sm text-white"
                     >
+                      <option value="CINEMATIC ADVERTISEMENTS & BRAND FILMS" className="bg-[#121216] text-white">CINEMATIC ADVERTISEMENTS &amp; BRAND FILMS</option>
+                      <option value="COMMERCIAL VIDEO PRODUCTION" className="bg-[#121216] text-white">COMMERCIAL VIDEO PRODUCTION</option>
+                      <option value="SOCIAL MEDIA REELS & PROMOS" className="bg-[#121216] text-white">SOCIAL MEDIA REELS &amp; PROMOS</option>
+                      <option value="SCRIPT WRITING & STORYBOARDING" className="bg-[#121216] text-white">SCRIPT WRITING &amp; STORYBOARDING</option>
+                      <option value="CREATIVE DIRECTION & ACTING DIRECTION" className="bg-[#121216] text-white">CREATIVE DIRECTION &amp; ACTING DIRECTION</option>
                       <option value="FEATURE FILM DIRECTING" className="bg-[#121216] text-white">FEATURE FILM DIRECTING</option>
-                      <option value="SCREENPLAY REVIEW & PITCH" className="bg-[#121216] text-white">SCREENPLAY REVIEW & PITCH</option>
-                      <option value="COMMERCIAL / MUSIC VIDEO" className="bg-[#121216] text-white">COMMERCIAL / MUSIC VIDEO</option>
-                      <option value="3D PRE-VIS & STORYBOARD" className="bg-[#121216] text-white">3D PRE-VIS & STORYBOARD</option>
                       <option value="OTHER / CUSTOM" className="bg-[#121216] text-white">OTHER / CUSTOM INQUIRY</option>
                     </select>
 
@@ -303,12 +308,12 @@ export const ContactSection: React.FC = () => {
 
                   <div>
                     <label className="block text-xs font-mono uppercase tracking-[0.15em] text-white/70 mb-2">
-                      Paragraph / Pitch Message *
+                      Paragraph / Project Brief *
                     </label>
                     <textarea
                       rows={4}
                       required
-                      placeholder="Type your message, pitch brief, timeline or project details here..."
+                      placeholder="Type your project brief, commercial advertisement requirements, timeline, budget, or ideas..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       className="w-full rounded-xl glass-input px-4 py-3 text-sm text-white placeholder-white/40"
@@ -324,16 +329,16 @@ export const ContactSection: React.FC = () => {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full rounded-full bg-white py-3.5 text-sm font-medium text-black hover:bg-white/90 disabled:opacity-70 flex items-center justify-center gap-2 transition-all duration-300 cursor-pointer shadow-lg"
+                    className="w-full rounded-full bg-white py-4 text-sm font-bold tracking-wider uppercase text-black hover:bg-white/90 disabled:opacity-70 flex items-center justify-center gap-2 transition-all duration-300 cursor-pointer shadow-xl active:scale-[0.99]"
                   >
                     {isSubmitting ? (
                       <>
                         <Loader2 size={16} className="animate-spin text-black" />
-                        <span>Sending Directly to Darane's Mail...</span>
+                        <span>Sending Brief Directly to Darane...</span>
                       </>
                     ) : (
                       <>
-                        <span>Send Pitch Brief Directly</span>
+                        <span>SEND YOUR PROJECT BRIEF</span>
                         <Send size={16} />
                       </>
                     )}

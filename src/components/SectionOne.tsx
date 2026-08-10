@@ -104,16 +104,21 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
           {/* Left Column - Headline */}
           <div className="flex flex-col items-start">
             <Reveal delay={150}>
-              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-white">
+              <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-white">
                 <Sparkles size={12} className="text-white" />
-                <span>Aspiring Cinema & Advertisement Director</span>
+                <span>Advertisement Director &amp; Filmmaker in Erode</span>
               </div>
             </Reveal>
 
-            
+            <Reveal delay={250}>
+              <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white drop-shadow-xl max-w-2xl leading-tight">
+                Darane Shivanganam — Advertisement Director &amp; Filmmaker
+              </h1>
+            </Reveal>
+
             <Reveal delay={350}>
-              <p className="mt-4 text-white/80 font-mono text-xs sm:text-sm uppercase tracking-[0.2em] drop-shadow-md">
-                Darane — Aspiring Cinema & Advertisement Director
+              <p className="mt-3 text-white/80 font-mono text-xs sm:text-sm uppercase tracking-[0.15em] drop-shadow-md">
+                Commercial Video Production • Brand Films • Social Media Reels • Storyboard &amp; Script Writing
               </p>
             </Reveal>
           </div>
@@ -126,8 +131,11 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
                     <img
                       src={imgSrc}
                       onError={() => setImgSrc(PORTRAIT_FALLBACK)}
-                      alt="darane_the_aspiring_director"
+                      alt="Darane Shivanganam - Advertisement Director &amp; Filmmaker in Erode, Tamil Nadu"
                       className="h-full w-full object-cover"
+                      loading="eager"
+                      width="80"
+                      height="96"
                     />
                   </div>
                   <div className="flex flex-col gap-1 pr-2">

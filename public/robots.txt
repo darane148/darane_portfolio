@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://darane148.github.io/darane_portfolio/sitemap.xml
