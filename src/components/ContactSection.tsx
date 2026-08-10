@@ -235,6 +235,22 @@ export const ContactSection: React.FC = () => {
                     <span className="font-medium text-white">in/darane</span>
                   </div>
                 </a>
+
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=3PXM%2B7HJ+Kollankoil,+Tamil+Nadu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center gap-3.5 text-sm text-white/90 hover:text-white transition-all p-3.5 rounded-2xl glass-card cursor-pointer"
+                >
+                  <div className="p-2 rounded-xl bg-rose-500/20 text-rose-300 border border-rose-400/30 group-hover:bg-rose-500/30 transition-colors">
+                    <MapPin size={18} />
+                  </div>
+                  <div>
+                    <div className="font-mono text-[10px] uppercase text-white/50">Location / Address</div>
+                    <span className="font-medium text-white block">3PXM+7HJ Kollankoil, Tamil Nadu</span>
+                    <span className="text-[11px] text-amber-300/90 font-mono">Erode, Tamil Nadu, India</span>
+                  </div>
+                </a>
               </div>
             </div>
           </Reveal>
