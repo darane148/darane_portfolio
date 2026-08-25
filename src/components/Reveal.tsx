@@ -8,18 +8,16 @@ interface RevealProps {
   popup?: boolean;
 }
 
-export const Reveal: React.FC<RevealProps> = ({ children, delay = 0, className = '', popup = true }) => {
+export const Reveal: React.FC<RevealProps> = ({ children, delay = 0, className = '' }) => {
   return (
     <motion.div
-      initial={{ opacity: 0, y: popup ? 38 : 20, scale: popup ? 0.88 : 0.96 }}
-      whileInView={{ opacity: 1, y: 0, scale: 1 }}
-      viewport={{ once: false, amount: 0.2 }}
+      initial={{ opacity: 0, y: 14 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.08 }}
       transition={{
-        duration: 0.6,
-        delay: delay / 1000,
-        type: 'spring',
-        stiffness: 240,
-        damping: 18,
+        duration: 0.42,
+        delay: Math.min(delay / 1000, 0.25),
+        ease: [0.25, 1, 0.5, 1], // Crisp cubic ease-out
       }}
       className={`will-change-transform ${className}`}
     >
@@ -27,4 +25,5 @@ export const Reveal: React.FC<RevealProps> = ({ children, delay = 0, className =
     </motion.div>
   );
 };
+
 

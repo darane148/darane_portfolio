@@ -17,25 +17,25 @@ export const UpcomingSection: React.FC = () => {
   };
 
   return (
-    <div className="relative z-10 w-full pt-20 sm:pt-24 pb-16 px-5 sm:px-8 md:px-12 max-w-7xl mx-auto min-h-screen flex flex-col justify-start">
+    <div className="relative z-10 w-full pt-16 sm:pt-20 md:pt-24 pb-12 sm:pb-16 px-4 sm:px-8 md:px-12 max-w-7xl mx-auto min-h-screen flex flex-col justify-start">
       {/* Header */}
-      <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between border-b border-white/15 pb-8 mb-12">
+      <div className="flex flex-col gap-4 sm:gap-6 md:flex-row md:items-end md:justify-between border-b border-white/15 pb-6 sm:pb-8 mb-6 sm:mb-12">
         <div>
           <Reveal delay={100}>
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-white mb-4">
-              <FileText size={13} />
-              <span>Screenplay & Writing Log</span>
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3 py-1 sm:px-3.5 sm:py-1.5 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.15em] text-white mb-2.5 sm:mb-4">
+              <FileText size={12} className="text-amber-300" />
+              <span>Screenplay &amp; Writing Log</span>
             </div>
           </Reveal>
           <Reveal delay={200}>
-            <h2 className="text-4xl sm:text-5xl font-normal tracking-tight text-white drop-shadow-lg">
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-normal tracking-tight text-white drop-shadow-lg">
               Active Feature Project
             </h2>
           </Reveal>
         </div>
 
         <Reveal delay={300}>
-          <p className="max-w-md text-sm sm:text-base text-white/80 leading-relaxed drop-shadow-md">
+          <p className="max-w-md text-xs sm:text-base text-white/80 leading-relaxed drop-shadow-md">
             Directorial log tracking active feature screenplay development, story research, and cyber technical world-building.
           </p>
         </Reveal>
@@ -45,64 +45,64 @@ export const UpcomingSection: React.FC = () => {
       <Reveal delay={150}>
         <div 
           onClick={handleCardClick}
-          className="group relative rounded-3xl glass-card p-6 sm:p-10 transition-all duration-300 hover:border-amber-400/50 hover:bg-black/85 cursor-pointer shadow-2xl bg-black/80 backdrop-blur-md border border-white/25"
+          className="group relative rounded-2xl sm:rounded-3xl glass-card p-4 sm:p-10 transition-all duration-300 hover:border-amber-400/50 hover:bg-black/85 cursor-pointer shadow-2xl bg-black/80 backdrop-blur-md border border-white/25"
         >
-          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5 sm:gap-8">
             {/* Left Main Details */}
-            <div className="space-y-4 max-w-3xl">
-              <div className="flex flex-wrap items-center gap-3 font-mono text-[11px] uppercase tracking-[0.12em] text-white">
+            <div className="space-y-3 sm:space-y-4 max-w-3xl">
+              <div className="flex flex-wrap items-center gap-2 sm:gap-3 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.1em] sm:tracking-[0.12em] text-white">
                 <span className="text-white font-extrabold flex items-center gap-1.5">
-                  <Terminal size={13} className="text-emerald-400" />
+                  <Terminal size={12} className="text-emerald-400" />
                   PROJECT 01
                 </span>
                 <span className="text-white/30">/</span>
                 <span className="text-white font-extrabold">
-                  CYBERCRIME FEATURE SCREENPLAY
+                  CYBERCRIME SCREENPLAY
                 </span>
                 <span className="text-white/30">/</span>
-                <span className="flex items-center gap-1.5 text-white font-extrabold">
-                  <Clock size={13} className="text-amber-300" />
-                  ACTIVE DRAFT (50% COMPLETED)
+                <span className="flex items-center gap-1 text-white font-extrabold">
+                  <Clock size={12} className="text-amber-300" />
+                  50% DRAFT
                 </span>
               </div>
 
-              <div className="flex items-center gap-3 pt-1">
-                <h3 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white group-hover:text-amber-300 transition-colors">
+              <div className="flex items-center gap-3 pt-0.5 sm:pt-1">
+                <h3 className="text-2xl sm:text-5xl font-extrabold tracking-tight text-white group-hover:text-amber-300 transition-colors">
                   ONEGRID
                 </h3>
-                <span className="px-3.5 py-1 rounded-full text-[11px] font-mono tracking-widest uppercase bg-white/10 text-white font-extrabold border border-white/25">
+                <span className="px-2.5 py-0.5 sm:px-3.5 sm:py-1 rounded-full text-[9px] sm:text-[11px] font-mono tracking-widest uppercase bg-white/10 text-white font-extrabold border border-white/25">
                   50% IN PROGRESS
                 </span>
               </div>
 
-              <p className="text-base sm:text-lg text-white font-medium leading-relaxed">
+              <p className="text-xs sm:text-lg text-white/90 font-normal sm:font-medium leading-relaxed">
                 A grand, high-concept cybercrime thriller screenplay fusing authentic engineering experiences, daily digital realities, deep story research, and technical cybersecurity expertise with cinematic directorial vision.
               </p>
 
-              <div className="flex flex-wrap items-center gap-3 pt-2">
-                <div className="text-xs font-mono text-white font-bold flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/20">
-                  <CheckCircle2 size={15} className="text-emerald-400 shrink-0" />
-                  <span>Screenplay Draft 50% Completed • On Process</span>
+              <div className="flex flex-wrap items-center gap-2 sm:gap-3 pt-1 sm:pt-2">
+                <div className="text-[11px] sm:text-xs font-mono text-white font-bold flex items-center gap-1.5 sm:gap-2 bg-white/10 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl border border-white/20">
+                  <CheckCircle2 size={13} className="text-emerald-400 shrink-0" />
+                  <span>Draft 50% Completed • On Process</span>
                 </div>
                 
-                <div className="text-xs font-mono text-white font-bold flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/20">
-                  <Lock size={13} className="text-amber-300 shrink-0" />
-                  <span>Logline Confidential • Click to Inspect Brief</span>
+                <div className="text-[11px] sm:text-xs font-mono text-white font-bold flex items-center gap-1.5 sm:gap-2 bg-white/10 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl border border-white/20">
+                  <Lock size={12} className="text-amber-300 shrink-0" />
+                  <span>Logline Confidential • Tap to Inspect</span>
                 </div>
               </div>
             </div>
 
             {/* Right Action & Progress Widget */}
-            <div className="w-full lg:w-80 glass-panel p-5 rounded-2xl space-y-4 shrink-0 border border-white/25 bg-black/90 shadow-inner">
-              <div className="space-y-2">
-                <div className="flex items-center justify-between font-mono text-xs uppercase text-white font-bold">
+            <div className="w-full lg:w-80 glass-panel p-3.5 sm:p-5 rounded-2xl space-y-3 sm:space-y-4 shrink-0 border border-white/25 bg-black/90 shadow-inner">
+              <div className="space-y-1.5 sm:space-y-2">
+                <div className="flex items-center justify-between font-mono text-[11px] sm:text-xs uppercase text-white font-bold">
                   <span className="flex items-center gap-1.5 text-white font-bold">
-                    <FileText size={13} className="text-emerald-400 shrink-0" />
+                    <FileText size={12} className="text-emerald-400 shrink-0" />
                     Screenplay Writing
                   </span>
                   <span className="font-extrabold text-white">50%</span>
                 </div>
-                <div className="h-2.5 w-full rounded-full bg-black/80 overflow-hidden border border-white/20">
+                <div className="h-2 sm:h-2.5 w-full rounded-full bg-black/80 overflow-hidden border border-white/20">
                   <div
                     className="h-full bg-emerald-400 transition-all duration-500 rounded-full"
                     style={{ width: '50%' }}
@@ -110,11 +110,11 @@ export const UpcomingSection: React.FC = () => {
                 </div>
               </div>
 
-              <div className="space-y-2">
-                <div className="flex items-center justify-between font-mono text-xs uppercase text-white font-bold">
+              <div className="space-y-1.5 sm:space-y-2">
+                <div className="flex items-center justify-between font-mono text-[11px] sm:text-xs uppercase text-white font-bold">
                   <span className="flex items-center gap-1.5 text-white font-bold">
-                    <ShieldAlert size={13} className="text-amber-300 shrink-0" />
-                    Cyber & Story Architecture
+                    <ShieldAlert size={12} className="text-amber-300 shrink-0" />
+                    Cyber &amp; Story Architecture
                   </span>
                   <span className="font-extrabold text-white">85%</span>
                 </div>

@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import { Reveal } from './Reveal';
 import { WorksGallery } from './works/WorksGallery';
+import { playSubtleClick } from '../utils/audioUtils';
 
 export const ResumeSection: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'EDUCATION' | 'SKILLS' | 'EXPERIENCE' | 'MY_WORKS'>('EDUCATION');
@@ -357,79 +358,79 @@ export const ResumeSection: React.FC = () => {
   );
 
   const SkillsView = () => (
-    <div className="space-y-10">
+    <div className="space-y-6 sm:space-y-10">
       {/* Featured Core Mindset & Adaptability Box */}
       <Reveal delay={80}>
-        <div className="rounded-3xl p-6 sm:p-8 bg-gradient-to-r from-amber-950/40 via-purple-950/30 to-zinc-950 border border-amber-400/40 shadow-2xl relative overflow-hidden space-y-6">
+        <div className="rounded-2xl sm:rounded-3xl p-4 sm:p-8 bg-gradient-to-r from-amber-950/40 via-purple-950/30 to-zinc-950 border border-amber-400/40 shadow-2xl relative overflow-hidden space-y-4 sm:space-y-6">
           <div className="absolute top-0 right-0 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
           
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-4">
-            <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-amber-300 font-extrabold">
-              <Sparkles size={16} className="text-amber-400 animate-pulse" />
-              <span>Personal Mindset & Core Strengths</span>
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-4 border-b border-white/10 pb-3 sm:pb-4">
+            <div className="flex items-center gap-2 font-mono text-[11px] sm:text-xs uppercase tracking-[0.18em] text-amber-300 font-extrabold">
+              <Sparkles size={14} className="text-amber-400 animate-pulse" />
+              <span>Personal Mindset &amp; Core Strengths</span>
             </div>
-            <span className="text-xs font-mono text-emerald-400 font-semibold bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-500/30 w-fit">
-              Ready For Global & High-Pressure Projects
+            <span className="text-[10px] sm:text-xs font-mono text-emerald-400 font-semibold bg-emerald-950/60 px-2.5 py-1 rounded-full border border-emerald-500/30 w-fit">
+              Ready For Global &amp; High-Pressure Projects
             </span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3.5 hover:border-amber-400/40 transition-all">
-              <div className="p-2.5 rounded-xl bg-amber-400/10 text-amber-300 border border-amber-400/20 shrink-0">
-                <Globe size={20} />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+            <div className="p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3 hover:border-amber-400/40 transition-all">
+              <div className="p-2 sm:p-2.5 rounded-xl bg-amber-400/10 text-amber-300 border border-amber-400/20 shrink-0">
+                <Globe size={18} />
               </div>
               <div>
-                <h4 className="text-sm font-bold text-white mb-0.5">Ready to Travel Worldwide 🌍</h4>
-                <p className="text-xs text-white/75 leading-relaxed font-mono">
-                  100% ready to travel across the world for shoots, global projects & on-location directions.
+                <h4 className="text-xs sm:text-sm font-bold text-white mb-0.5">Ready to Travel Worldwide 🌍</h4>
+                <p className="text-[11px] sm:text-xs text-white/75 leading-relaxed font-mono">
+                  100% ready to travel across the world for shoots, global projects &amp; on-location directions.
                 </p>
               </div>
             </div>
 
-            <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3.5 hover:border-amber-400/40 transition-all">
-              <div className="p-2.5 rounded-xl bg-sky-400/10 text-sky-300 border border-sky-400/20 shrink-0">
-                <Brain size={20} />
+            <div className="p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3 hover:border-amber-400/40 transition-all">
+              <div className="p-2 sm:p-2.5 rounded-xl bg-sky-400/10 text-sky-300 border border-sky-400/20 shrink-0">
+                <Brain size={18} />
               </div>
               <div>
-                <h4 className="text-sm font-bold text-white mb-0.5">Strong Research Mindset 🧠</h4>
-                <p className="text-xs text-white/75 leading-relaxed font-mono">
-                  Deep investigative research into stories, worldbuilding, tech domains & audience psychology.
+                <h4 className="text-xs sm:text-sm font-bold text-white mb-0.5">Strong Research Mindset 🧠</h4>
+                <p className="text-[11px] sm:text-xs text-white/75 leading-relaxed font-mono">
+                  Deep investigative research into stories, worldbuilding, tech domains &amp; audience psychology.
                 </p>
               </div>
             </div>
 
-            <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3.5 hover:border-amber-400/40 transition-all">
-              <div className="p-2.5 rounded-xl bg-emerald-400/10 text-emerald-300 border border-emerald-400/20 shrink-0">
-                <Compass size={20} />
+            <div className="p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3 hover:border-amber-400/40 transition-all">
+              <div className="p-2 sm:p-2.5 rounded-xl bg-emerald-400/10 text-emerald-300 border border-emerald-400/20 shrink-0">
+                <Compass size={18} />
               </div>
               <div>
-                <h4 className="text-sm font-bold text-white mb-0.5">Logic Checker (Deep Thinking) 💡</h4>
-                <p className="text-xs text-white/75 leading-relaxed font-mono">
-                  Strict analytical logic, flaw checking, narrative coherence & structured problem solving.
+                <h4 className="text-xs sm:text-sm font-bold text-white mb-0.5">Logic Checker (Deep Thinking) 💡</h4>
+                <p className="text-[11px] sm:text-xs text-white/75 leading-relaxed font-mono">
+                  Strict analytical logic, flaw checking, narrative coherence &amp; structured problem solving.
                 </p>
               </div>
             </div>
 
-            <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3.5 hover:border-amber-400/40 transition-all">
-              <div className="p-2.5 rounded-xl bg-purple-400/10 text-purple-300 border border-purple-400/20 shrink-0">
-                <Shield size={20} />
+            <div className="p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3 hover:border-amber-400/40 transition-all">
+              <div className="p-2 sm:p-2.5 rounded-xl bg-purple-400/10 text-purple-300 border border-purple-400/20 shrink-0">
+                <Shield size={18} />
               </div>
               <div>
-                <h4 className="text-sm font-bold text-white mb-0.5">Strong Composure & Patience (Porumai) 🧘‍♂️</h4>
-                <p className="text-xs text-white/75 leading-relaxed font-mono">
-                  Calm, composed & highly patient under intense set pressure, tight deadlines & complex team dynamics.
+                <h4 className="text-xs sm:text-sm font-bold text-white mb-0.5">Strong Composure &amp; Patience 🧘‍♂️</h4>
+                <p className="text-[11px] sm:text-xs text-white/75 leading-relaxed font-mono">
+                  Calm, composed &amp; highly patient under intense set pressure, tight deadlines &amp; complex team dynamics.
                 </p>
               </div>
             </div>
 
-            <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3.5 hover:border-amber-400/40 transition-all sm:col-span-2 lg:col-span-2">
-              <div className="p-2.5 rounded-xl bg-pink-400/10 text-pink-300 border border-pink-400/20 shrink-0">
-                <Zap size={20} />
+            <div className="p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-white/5 border border-white/10 flex items-start gap-3 hover:border-amber-400/40 transition-all sm:col-span-2 lg:col-span-2">
+              <div className="p-2 sm:p-2.5 rounded-xl bg-pink-400/10 text-pink-300 border border-pink-400/20 shrink-0">
+                <Zap size={18} />
               </div>
               <div>
-                <h4 className="text-sm font-bold text-white mb-0.5">Easy Adaptability & Effortlessly Flexible 🔄</h4>
-                <p className="text-xs text-white/75 leading-relaxed font-mono">
-                  Seamless adaptation to sudden shoot updates, multi-role requirements, tech tools & fast-moving environments.
+                <h4 className="text-xs sm:text-sm font-bold text-white mb-0.5">Easy Adaptability &amp; Effortlessly Flexible 🔄</h4>
+                <p className="text-[11px] sm:text-xs text-white/75 leading-relaxed font-mono">
+                  Seamless adaptation to sudden shoot updates, multi-role requirements, tech tools &amp; fast-moving environments.
                 </p>
               </div>
             </div>
@@ -569,172 +570,155 @@ export const ResumeSection: React.FC = () => {
   );
 
   return (
-    <div className="relative z-10 w-full pt-20 sm:pt-24 pb-16 px-4 sm:px-8 md:px-12 max-w-7xl mx-auto min-h-screen flex flex-col justify-start">
+    <div className="relative z-10 w-full pt-16 sm:pt-20 md:pt-24 pb-12 sm:pb-16 px-4 sm:px-8 md:px-12 max-w-7xl mx-auto min-h-screen flex flex-col justify-start">
       {/* Section Header */}
-      <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between border-b border-white/15 pb-8 mb-8 md:mb-12">
+      <div className="flex flex-col gap-4 sm:gap-6 md:flex-row md:items-end md:justify-between border-b border-white/15 pb-6 sm:pb-8 mb-6 sm:mb-12">
         <div>
           <Reveal delay={100}>
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-white mb-4">
-              <Award size={13} />
-              <span>Resume & Profile</span>
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3 py-1 sm:px-3.5 sm:py-1.5 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.15em] text-white mb-2.5 sm:mb-4">
+              <Award size={12} className="text-amber-300" />
+              <span>Resume &amp; Profile</span>
             </div>
           </Reveal>
           <Reveal delay={200}>
-            <h2 className="text-3xl sm:text-5xl font-normal tracking-tight text-white drop-shadow-lg">
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-normal tracking-tight text-white drop-shadow-lg">
               Darane's Profile
             </h2>
           </Reveal>
         </div>
 
-        {/* Tab Selection Navigation — Desktop ONLY */}
-        <div className="hidden md:block">
+        {/* Unified Tab Selection Navigation — Responsive for Mobile & Desktop */}
+        <div className="w-full md:w-auto">
           <Reveal delay={300}>
-            <div className="flex flex-wrap gap-2 glass-panel p-1.5 rounded-full">
+            <div className="flex items-center gap-1 glass-panel p-1 rounded-xl md:rounded-full overflow-x-auto custom-scrollbar">
               <button
-                onClick={() => setActiveTab('EDUCATION')}
-                className={`rounded-full px-4 py-2 font-mono text-[10px] uppercase tracking-[0.15em] transition-all duration-300 cursor-pointer ${
+                onClick={() => { playSubtleClick(); setActiveTab('EDUCATION'); }}
+                className={`flex-1 md:flex-initial flex items-center justify-center gap-1.5 rounded-lg md:rounded-full px-2.5 sm:px-4 py-2 md:py-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.1em] sm:tracking-[0.12em] transition-all duration-300 cursor-pointer shrink-0 active:scale-95 ${
                   activeTab === 'EDUCATION'
-                    ? 'bg-white text-black font-semibold shadow-md'
-                    : 'text-white/70 hover:text-white'
+                    ? 'bg-white text-black font-bold shadow-lg'
+                    : 'text-white/70 hover:text-white bg-white/5 md:bg-transparent'
                 }`}
               >
-                Education
+                <GraduationCap size={13} className={activeTab === 'EDUCATION' ? 'text-amber-600' : 'text-white/60'} />
+                <span>Edu</span>
               </button>
               <button
-                onClick={() => setActiveTab('SKILLS')}
-                className={`rounded-full px-4 py-2 font-mono text-[10px] uppercase tracking-[0.15em] transition-all duration-300 cursor-pointer ${
+                onClick={() => { playSubtleClick(); setActiveTab('SKILLS'); }}
+                className={`flex-1 md:flex-initial flex items-center justify-center gap-1.5 rounded-lg md:rounded-full px-2.5 sm:px-4 py-2 md:py-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.1em] sm:tracking-[0.12em] transition-all duration-300 cursor-pointer shrink-0 active:scale-95 ${
                   activeTab === 'SKILLS'
-                    ? 'bg-white text-black font-semibold shadow-md'
-                    : 'text-white/70 hover:text-white'
+                    ? 'bg-white text-black font-bold shadow-lg'
+                    : 'text-white/70 hover:text-white bg-white/5 md:bg-transparent'
                 }`}
               >
-                Skills
+                <Sparkles size={13} className={activeTab === 'SKILLS' ? 'text-sky-600' : 'text-white/60'} />
+                <span>Skills</span>
               </button>
               <button
-                onClick={() => setActiveTab('EXPERIENCE')}
-                className={`rounded-full px-4 py-2 font-mono text-[10px] uppercase tracking-[0.15em] transition-all duration-300 cursor-pointer ${
+                onClick={() => { playSubtleClick(); setActiveTab('EXPERIENCE'); }}
+                className={`flex-1 md:flex-initial flex items-center justify-center gap-1.5 rounded-lg md:rounded-full px-2.5 sm:px-4 py-2 md:py-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.1em] sm:tracking-[0.12em] transition-all duration-300 cursor-pointer shrink-0 active:scale-95 ${
                   activeTab === 'EXPERIENCE'
-                    ? 'bg-white text-black font-semibold shadow-md'
-                    : 'text-white/70 hover:text-white'
+                    ? 'bg-white text-black font-bold shadow-lg'
+                    : 'text-white/70 hover:text-white bg-white/5 md:bg-transparent'
                 }`}
               >
-                Experience
+                <Building2 size={13} className={activeTab === 'EXPERIENCE' ? 'text-emerald-600' : 'text-white/60'} />
+                <span>Exp</span>
               </button>
               <button
-                onClick={() => setActiveTab('MY_WORKS')}
-                className={`rounded-full px-4 py-2 font-mono text-[10px] uppercase tracking-[0.15em] transition-all duration-300 cursor-pointer ${
+                onClick={() => { playSubtleClick(); setActiveTab('MY_WORKS'); }}
+                className={`flex-1 md:flex-initial flex items-center justify-center gap-1.5 rounded-lg md:rounded-full px-2.5 sm:px-4 py-2 md:py-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.1em] sm:tracking-[0.12em] transition-all duration-300 cursor-pointer shrink-0 active:scale-95 ${
                   activeTab === 'MY_WORKS'
-                    ? 'bg-white text-black font-semibold shadow-md'
-                    : 'text-white/70 hover:text-white'
+                    ? 'bg-white text-black font-bold shadow-lg'
+                    : 'text-white/70 hover:text-white bg-white/5 md:bg-transparent'
                 }`}
               >
-                My Works
+                <Film size={13} className={activeTab === 'MY_WORKS' ? 'text-purple-600' : 'text-white/60'} />
+                <span>Works</span>
               </button>
             </div>
           </Reveal>
         </div>
-
-        {/* Mobile Quick Jump Pills — Mobile ONLY */}
-        <div className="block md:hidden overflow-x-auto custom-scrollbar py-1 -mx-2 px-2">
-          <div className="flex items-center gap-2 min-w-max">
-            <button
-              onClick={() => scrollToMobileSection('m-education')}
-              className="px-3.5 py-1.5 rounded-full glass-badge font-mono text-[10px] uppercase tracking-wider text-amber-300 border border-amber-400/30 flex items-center gap-1.5 bg-black/60 active:scale-95 transition-transform"
-            >
-              <GraduationCap size={12} /> Education
-            </button>
-            <button
-              onClick={() => scrollToMobileSection('m-skills')}
-              className="px-3.5 py-1.5 rounded-full glass-badge font-mono text-[10px] uppercase tracking-wider text-sky-300 border border-sky-400/30 flex items-center gap-1.5 bg-black/60 active:scale-95 transition-transform"
-            >
-              <Sparkles size={12} /> Skills
-            </button>
-            <button
-              onClick={() => scrollToMobileSection('m-experience')}
-              className="px-3.5 py-1.5 rounded-full glass-badge font-mono text-[10px] uppercase tracking-wider text-emerald-300 border border-emerald-400/30 flex items-center gap-1.5 bg-black/60 active:scale-95 transition-transform"
-            >
-              <Building2 size={12} /> Experience
-            </button>
-            <button
-              onClick={() => scrollToMobileSection('m-works')}
-              className="px-3.5 py-1.5 rounded-full glass-badge font-mono text-[10px] uppercase tracking-wider text-purple-300 border border-purple-400/30 flex items-center gap-1.5 bg-black/60 active:scale-95 transition-transform"
-            >
-              <Film size={12} /> My Works
-            </button>
-          </div>
-        </div>
       </div>
 
-      {/* DESKTOP VIEW (md:block) */}
-      <div className="hidden md:block">
+      {/* Main Tab Content View for both Mobile & Desktop */}
+      <div className="w-full pb-6">
         {activeTab === 'EDUCATION' && <EducationView />}
         {activeTab === 'SKILLS' && <SkillsView />}
         {activeTab === 'EXPERIENCE' && <ExperienceView />}
         {activeTab === 'MY_WORKS' && <WorksGallery />}
       </div>
 
-      {/* MOBILE SEQUENTIAL STACKED VIEW (md:hidden) */}
-      <div className="block md:hidden space-y-12">
-        {/* 1. Education */}
-        <div id="m-education" className="space-y-4 pt-1">
-          <div className="flex items-center gap-2 border-b border-amber-400/30 pb-2.5">
-            <GraduationCap size={16} className="text-amber-400" />
-            <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-amber-300 font-bold">
-              1. Education
-            </h3>
-          </div>
-          <EducationView />
+      {/* Quick Tab Switcher & Step Navigator */}
+      <div className="flex items-center justify-between gap-3 pt-4 pb-4 border-t border-white/10">
+        <button
+          onClick={() => {
+            playSubtleClick();
+            if (activeTab === 'SKILLS') setActiveTab('EDUCATION');
+            else if (activeTab === 'EXPERIENCE') setActiveTab('SKILLS');
+            else if (activeTab === 'MY_WORKS') setActiveTab('EXPERIENCE');
+          }}
+          disabled={activeTab === 'EDUCATION'}
+          className={`px-4 py-2 rounded-xl text-xs font-mono uppercase tracking-wider flex items-center gap-1.5 transition-all ${
+            activeTab === 'EDUCATION'
+              ? 'opacity-30 cursor-not-allowed text-white/40'
+              : 'glass-badge hover:bg-white/15 text-white active:scale-95 cursor-pointer'
+          }`}
+        >
+          <span>← Previous Tab</span>
+        </button>
+
+        <div className="hidden sm:flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-widest text-white/50">
+          <span className={activeTab === 'EDUCATION' ? 'text-amber-300 font-bold' : ''}>Edu</span>
+          <span>•</span>
+          <span className={activeTab === 'SKILLS' ? 'text-amber-300 font-bold' : ''}>Skills</span>
+          <span>•</span>
+          <span className={activeTab === 'EXPERIENCE' ? 'text-amber-300 font-bold' : ''}>Exp</span>
+          <span>•</span>
+          <span className={activeTab === 'MY_WORKS' ? 'text-amber-300 font-bold' : ''}>Works</span>
         </div>
 
-        {/* 2. Skills */}
-        <div id="m-skills" className="space-y-4 pt-2 border-t border-white/10">
-          <div className="flex items-center gap-2 border-b border-sky-400/30 pb-2.5">
-            <Sparkles size={16} className="text-sky-400" />
-            <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-sky-300 font-bold">
-              2. Skills & Disciplines
-            </h3>
-          </div>
-          <SkillsView />
-        </div>
-
-        {/* 3. Experience */}
-        <div id="m-experience" className="space-y-4 pt-2 border-t border-white/10">
-          <div className="flex items-center gap-2 border-b border-emerald-400/30 pb-2.5">
-            <Building2 size={16} className="text-emerald-400" />
-            <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-emerald-300 font-bold">
-              3. Work Experience
-            </h3>
-          </div>
-          <ExperienceView />
-        </div>
-
-        {/* 4. My Works */}
-        <div id="m-works" className="space-y-4 pt-2 border-t border-white/10">
-          <div className="flex items-center gap-2 border-b border-purple-400/30 pb-2.5">
-            <Film size={16} className="text-purple-400" />
-            <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-purple-300 font-bold">
-              4. My Works & Portfolio
-            </h3>
-          </div>
-          <WorksGallery />
-        </div>
-
-        {/* Transition indicator to Screenplays section */}
-        <div className="pt-6 pb-4 border-t border-amber-400/30 flex flex-col items-center justify-center text-center space-y-3">
-          <span className="font-mono text-[11px] uppercase tracking-widest text-amber-200">
-            Next: Screenplays & Concepts
-          </span>
+        {activeTab !== 'MY_WORKS' ? (
           <button
             onClick={() => {
+              playSubtleClick();
+              if (activeTab === 'EDUCATION') setActiveTab('SKILLS');
+              else if (activeTab === 'SKILLS') setActiveTab('EXPERIENCE');
+              else if (activeTab === 'EXPERIENCE') setActiveTab('MY_WORKS');
+            }}
+            className="px-4 py-2 rounded-xl text-xs font-mono uppercase tracking-wider flex items-center gap-1.5 glass-badge hover:bg-white/15 text-amber-300 active:scale-95 cursor-pointer"
+          >
+            <span>Next Tab →</span>
+          </button>
+        ) : (
+          <button
+            onClick={() => {
+              playSubtleClick();
               const el = document.getElementById('upcoming');
               if (el) el.scrollIntoView({ behavior: 'smooth' });
             }}
-            className="w-full max-w-xs py-3 px-5 rounded-xl bg-amber-400 text-black font-bold text-xs font-mono uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg active:scale-95 transition-transform cursor-pointer"
+            className="px-4 py-2 rounded-xl text-xs font-mono uppercase tracking-wider flex items-center gap-1.5 bg-amber-400 text-black font-bold active:scale-95 transition-transform cursor-pointer shadow-md"
           >
-            <span>Proceed to Screenplay Section</span>
-            <ArrowUpRight size={16} />
+            <span>Next: Screenplay →</span>
           </button>
-        </div>
+        )}
+      </div>
+
+      {/* Bottom helper next CTA for mobile & desktop */}
+      <div className="pt-4 pb-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span className="font-mono text-[11px] uppercase tracking-widest text-white/60 text-center sm:text-left">
+          Explore Feature Screenplay Draft &amp; Writing Log
+        </span>
+        <button
+          onClick={() => {
+            playSubtleClick();
+            const el = document.getElementById('upcoming');
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+          }}
+          className="w-full sm:w-auto py-3 px-6 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-xs font-mono uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg active:scale-95 transition-transform cursor-pointer"
+        >
+          <span>View Screenplay (ONEGRID)</span>
+          <ArrowUpRight size={16} className="text-amber-400" />
+        </button>
       </div>
     </div>
   );

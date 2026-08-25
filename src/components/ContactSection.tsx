@@ -70,45 +70,45 @@ export const ContactSection: React.FC = () => {
 
 
   return (
-    <div className="relative z-10 w-full pt-20 sm:pt-24 pb-16 px-5 sm:px-8 md:px-12 max-w-7xl mx-auto min-h-screen flex flex-col justify-start">
+    <div className="relative z-10 w-full pt-16 sm:pt-20 md:pt-24 pb-28 sm:pb-16 px-4 sm:px-8 md:px-12 max-w-7xl mx-auto min-h-screen flex flex-col justify-start">
       {/* Header */}
-      <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between border-b border-white/15 pb-8 mb-12">
+      <div className="flex flex-col gap-4 sm:gap-6 md:flex-row md:items-end md:justify-between border-b border-white/15 pb-6 sm:pb-8 mb-6 sm:mb-12">
         <div>
           <Reveal delay={100}>
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-white mb-4">
-              <Mail size={13} />
-              <span>Contact & Pitch Submissions</span>
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3 py-1 sm:px-3.5 sm:py-1.5 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.15em] text-white mb-2.5 sm:mb-4">
+              <Mail size={12} className="text-amber-300" />
+              <span>Contact &amp; Pitch Submissions</span>
             </div>
           </Reveal>
           <Reveal delay={200}>
-            <h2 className="text-4xl sm:text-5xl font-normal tracking-tight text-white drop-shadow-lg">
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-normal tracking-tight text-white drop-shadow-lg">
               Contact Darane Shivanganam
             </h2>
-            <p className="font-mono text-xs uppercase tracking-[0.15em] text-amber-300 mt-2">
+            <p className="font-mono text-[11px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.15em] text-amber-300 mt-1.5 sm:mt-2">
               Advertisement Director &amp; Commercial Video Production in Erode, Tamil Nadu
             </p>
           </Reveal>
         </div>
 
         <Reveal delay={300}>
-          <p className="max-w-md text-sm sm:text-base text-white/80 leading-relaxed drop-shadow-md">
+          <p className="max-w-md text-xs sm:text-base text-white/80 leading-relaxed drop-shadow-md">
             Looking for cinematic advertisements, brand films, social media reels, or commercial video production in Erode? Reach out to Darane Shivanganam for script writing, direction, storyboarding, and creative visual execution.
           </p>
         </Reveal>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-12">
         {/* Left Info Panel */}
-        <div className="lg:col-span-5 space-y-6">
+        <div className="lg:col-span-5 space-y-4 sm:space-y-6">
           {/* Glassmorphism Mindset & Readiness Card */}
           <Reveal delay={150}>
-            <div className="rounded-2xl glass-panel p-5 border border-amber-400/40 bg-black/60 backdrop-blur-md shadow-2xl space-y-3.5">
+            <div className="rounded-2xl glass-panel p-4 sm:p-5 border border-amber-400/40 bg-black/60 backdrop-blur-md shadow-2xl space-y-3">
               <div className="flex items-center justify-between border-b border-white/15 pb-2.5">
-                <div className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-amber-300 font-extrabold">
-                  <Sparkles size={14} className="text-amber-400 animate-pulse" />
+                <div className="flex items-center gap-1.5 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.15em] text-amber-300 font-extrabold">
+                  <Sparkles size={13} className="text-amber-400 animate-pulse" />
                   <span>CAN-DO EXECUTION MINDSET</span>
                 </div>
-                <span className="text-[10px] font-mono text-emerald-300 bg-emerald-950/80 px-2.5 py-0.5 rounded-full border border-emerald-500/40 font-semibold">
+                <span className="text-[9px] sm:text-[10px] font-mono text-emerald-300 bg-emerald-950/80 px-2 py-0.5 rounded-full border border-emerald-500/40 font-semibold">
                   100% SELF-DRIVEN
                 </span>
               </div>
@@ -117,63 +117,63 @@ export const ContactSection: React.FC = () => {
                 "I built this entire website independently—proving that nothing is impossible when passion drives execution. I specialize in turning complex challenges into extraordinary outcomes."
               </p>
 
-              <div className="p-3 rounded-xl bg-white/5 border border-white/10 space-y-1">
-                <div className="text-xs font-bold text-amber-200 flex items-center gap-1.5">
-                  <Zap size={14} className="text-amber-400" />
+              <div className="p-2.5 sm:p-3 rounded-xl bg-white/5 border border-white/10 space-y-1">
+                <div className="text-[11px] sm:text-xs font-bold text-amber-200 flex items-center gap-1.5">
+                  <Zap size={13} className="text-amber-400" />
                   <span>30-Day Skill Mastery Guarantee</span>
                 </div>
-                <p className="text-xs text-white/80 leading-relaxed">
+                <p className="text-[11px] sm:text-xs text-white/80 leading-relaxed">
                   Tell me what skill or tool your project requires—I will master it within a month and deliver high-impact results for you.
                 </p>
               </div>
 
-              <div className="flex flex-wrap gap-1.5 pt-1">
-                <span className="text-[11px] font-mono bg-amber-400/15 text-amber-300 px-2.5 py-1 rounded-md border border-amber-400/30">
+              <div className="flex flex-wrap gap-1.5 pt-0.5">
+                <span className="text-[10px] sm:text-[11px] font-mono bg-amber-400/15 text-amber-300 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md border border-amber-400/30">
                   🔥 Passionate
                 </span>
-                <span className="text-[11px] font-mono bg-sky-400/15 text-sky-300 px-2.5 py-1 rounded-md border border-sky-400/30">
+                <span className="text-[10px] sm:text-[11px] font-mono bg-sky-400/15 text-sky-300 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md border border-sky-400/30">
                   🧠 Ready to Learn
                 </span>
-                <span className="text-[11px] font-mono bg-purple-400/15 text-purple-300 px-2.5 py-1 rounded-md border border-purple-400/30">
+                <span className="text-[10px] sm:text-[11px] font-mono bg-purple-400/15 text-purple-300 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md border border-purple-400/30">
                   🌍 Ready to Travel
                 </span>
-                <span className="text-[11px] font-mono bg-emerald-400/15 text-emerald-300 px-2.5 py-1 rounded-md border border-emerald-400/30">
+                <span className="text-[10px] sm:text-[11px] font-mono bg-emerald-400/15 text-emerald-300 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md border border-emerald-400/30">
                   🤝 Ready to Work
                 </span>
               </div>
 
-              <div className="pt-2 text-xs font-medium text-amber-200/90 italic border-t border-white/10 flex items-center justify-between">
+              <div className="pt-2 text-[11px] sm:text-xs font-medium text-amber-200/90 italic border-t border-white/10 flex items-center justify-between">
                 <span>"Let's start the conversation!"</span>
               </div>
             </div>
           </Reveal>
 
           <Reveal delay={200}>
-            <div className="rounded-2xl glass-panel p-8 space-y-6">
+            <div className="rounded-2xl glass-panel p-4 sm:p-8 space-y-4 sm:space-y-6">
               <div className="flex items-center gap-3">
-                <div className="p-2.5 rounded-xl glass-badge">
-                  <Clapperboard size={22} className="text-white" />
+                <div className="p-2 sm:p-2.5 rounded-xl glass-badge">
+                  <Clapperboard size={18} className="text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold tracking-wider text-white uppercase">DARANE</h3>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/60">Aspiring Cinema Director</p>
+                  <h3 className="text-lg sm:text-xl font-semibold tracking-wider text-white uppercase">DARANE</h3>
+                  <p className="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.2em] text-white/60">Aspiring Cinema Director</p>
                 </div>
               </div>
 
-              <p className="text-sm text-white/80 leading-relaxed">
+              <p className="text-xs sm:text-sm text-white/80 leading-relaxed">
                 Every major creative milestone begins with a single conversation. Please do not hesitate to reach out or call directly—I am always ready to connect and discuss your vision.
               </p>
 
-              <div className="space-y-3 pt-4 border-t border-white/10">
+              <div className="space-y-2.5 sm:space-y-3 pt-3 sm:pt-4 border-t border-white/10">
                 <a
                   href="tel:+916380370570"
-                  className="group flex items-center gap-3.5 text-sm text-white/90 hover:text-white transition-all p-3.5 rounded-2xl glass-card cursor-pointer"
+                  className="group flex items-center gap-3 text-xs sm:text-sm text-white/90 hover:text-white transition-all p-3 sm:p-3.5 rounded-xl sm:rounded-2xl glass-card cursor-pointer"
                 >
                   <div className="p-2 rounded-xl bg-sky-500/20 text-sky-300 border border-sky-400/30 group-hover:bg-sky-500/30 transition-colors">
-                    <Phone size={18} />
+                    <Phone size={16} />
                   </div>
                   <div>
-                    <div className="font-mono text-[10px] uppercase text-white/50">Direct Phone Call</div>
+                    <div className="font-mono text-[9px] sm:text-[10px] uppercase text-white/50">Direct Phone Call</div>
                     <span className="font-medium text-white">+91 6380370570</span>
                   </div>
                 </a>
@@ -274,12 +274,12 @@ export const ContactSection: React.FC = () => {
         {/* Right Form Panel */}
         <div className="lg:col-span-7">
           <Reveal delay={300}>
-            <div className="rounded-2xl glass-panel p-8">
+            <div className="rounded-2xl glass-panel p-4 sm:p-8">
               {!submitted ? (
-                <form onSubmit={handleSubmit} className="space-y-6">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                     <div>
-                      <label className="block text-xs font-mono uppercase tracking-[0.15em] text-white/70 mb-2">
+                      <label className="block text-[11px] sm:text-xs font-mono uppercase tracking-[0.12em] sm:tracking-[0.15em] text-white/70 mb-1.5 sm:mb-2">
                         Your Name *
                       </label>
                       <input
@@ -288,12 +288,12 @@ export const ContactSection: React.FC = () => {
                         placeholder="e.g. Director / Producer Name"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full rounded-xl glass-input px-4 py-3 text-sm text-white placeholder-white/40"
+                        className="w-full rounded-xl glass-input px-3.5 sm:px-4 py-2.5 sm:py-3.5 text-sm text-white placeholder-white/40"
                       />
                     </div>
 
                     <div>
-                      <label className="block text-xs font-mono uppercase tracking-[0.15em] text-white/70 mb-2">
+                      <label className="block text-[11px] sm:text-xs font-mono uppercase tracking-[0.12em] sm:tracking-[0.15em] text-white/70 mb-1.5 sm:mb-2">
                         Phone Number *
                       </label>
                       <input
@@ -302,19 +302,19 @@ export const ContactSection: React.FC = () => {
                         placeholder="e.g. +91 9876543210"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        className="w-full rounded-xl glass-input px-4 py-3 text-sm text-white placeholder-white/40"
+                        className="w-full rounded-xl glass-input px-3.5 sm:px-4 py-2.5 sm:py-3.5 text-sm text-white placeholder-white/40"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-xs font-mono uppercase tracking-[0.15em] text-white/70 mb-2">
+                    <label className="block text-[11px] sm:text-xs font-mono uppercase tracking-[0.12em] sm:tracking-[0.15em] text-white/70 mb-1.5 sm:mb-2">
                       Regarding / Subject *
                     </label>
                     <select
                       value={formData.regarding}
                       onChange={(e) => setFormData({ ...formData, regarding: e.target.value })}
-                      className="w-full rounded-xl glass-input px-4 py-3 text-sm text-white"
+                      className="w-full rounded-xl glass-input px-3.5 sm:px-4 py-2.5 sm:py-3.5 text-sm text-white cursor-pointer"
                     >
                       <option value="CINEMATIC ADVERTISEMENTS & BRAND FILMS" className="bg-[#121216] text-white">CINEMATIC ADVERTISEMENTS &amp; BRAND FILMS</option>
                       <option value="COMMERCIAL VIDEO PRODUCTION" className="bg-[#121216] text-white">COMMERCIAL VIDEO PRODUCTION</option>
@@ -332,13 +332,13 @@ export const ContactSection: React.FC = () => {
                         placeholder="Specify topic / regarding..."
                         value={formData.customRegarding}
                         onChange={(e) => setFormData({ ...formData, customRegarding: e.target.value })}
-                        className="w-full rounded-xl glass-input px-4 py-3 text-sm text-white placeholder-white/40 mt-3"
+                        className="w-full rounded-xl glass-input px-3.5 sm:px-4 py-2.5 sm:py-3.5 text-sm text-white placeholder-white/40 mt-3"
                       />
                     )}
                   </div>
 
                   <div>
-                    <label className="block text-xs font-mono uppercase tracking-[0.15em] text-white/70 mb-2">
+                    <label className="block text-[11px] sm:text-xs font-mono uppercase tracking-[0.12em] sm:tracking-[0.15em] text-white/70 mb-1.5 sm:mb-2">
                       Paragraph / Project Brief *
                     </label>
                     <textarea
@@ -347,7 +347,7 @@ export const ContactSection: React.FC = () => {
                       placeholder="Type your project brief, commercial advertisement requirements, timeline, budget, or ideas..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full rounded-xl glass-input px-4 py-3 text-sm text-white placeholder-white/40"
+                      className="w-full rounded-xl glass-input px-3.5 sm:px-4 py-2.5 sm:py-3.5 text-sm text-white placeholder-white/40"
                     />
                   </div>
 
@@ -360,7 +360,7 @@ export const ContactSection: React.FC = () => {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full rounded-full bg-white py-4 text-sm font-bold tracking-wider uppercase text-black hover:bg-white/90 disabled:opacity-70 flex items-center justify-center gap-2 transition-all duration-300 cursor-pointer shadow-xl active:scale-[0.99]"
+                    className="w-full rounded-full bg-white py-3.5 sm:py-4 text-xs sm:text-sm font-bold tracking-wider uppercase text-black hover:bg-white/90 disabled:opacity-70 flex items-center justify-center gap-2 transition-all duration-300 cursor-pointer shadow-xl active:scale-[0.99]"
                   >
                     {isSubmitting ? (
                       <>

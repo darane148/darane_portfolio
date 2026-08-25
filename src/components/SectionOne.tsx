@@ -66,15 +66,15 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
 
   return (
     <>
-      <div className="relative z-10 w-full pt-20 sm:pt-24 pb-16 px-5 sm:px-8 md:px-12 flex flex-col justify-between max-w-7xl mx-auto min-h-screen">
+      <div className="relative z-10 w-full pt-16 sm:pt-20 md:pt-24 pb-8 sm:pb-12 px-4 sm:px-8 md:px-12 flex flex-col justify-between max-w-7xl mx-auto min-h-screen">
         {/* Top row */}
-        <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between w-full">
+        <div className="flex flex-col gap-3.5 sm:gap-8 sm:flex-row sm:items-start sm:justify-between w-full">
           {/* Left - Cinema Specializations */}
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-wrap items-center gap-1.5 sm:flex-col sm:items-start sm:gap-2">
             {directorCategories.map((cat, i) => (
-              <Reveal key={cat} delay={150 + i * 120}>
-                <div className="font-mono text-xs uppercase tracking-[0.15em] text-white/90 drop-shadow-md flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-white/60"></span>
+              <Reveal key={cat} delay={150 + i * 100}>
+                <div className="font-mono text-[10px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.15em] text-white/90 glass-badge px-2.5 py-1 rounded-full sm:p-0 sm:border-0 sm:bg-transparent flex items-center gap-1.5 drop-shadow-sm">
+                  <span className="h-1.5 w-1.5 rounded-full bg-amber-400"></span>
                   {cat}
                 </div>
               </Reveal>
@@ -83,12 +83,12 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
 
           {/* Right - Welcoming Quote */}
           <Reveal delay={300}>
-            <div className="max-w-md glass-panel p-5 rounded-2xl sm:text-right">
+            <div className="max-w-md glass-panel p-3 sm:p-5 rounded-xl sm:rounded-2xl sm:text-right">
               <div className="flex items-center gap-1.5 text-white/70 mb-1 sm:justify-end">
-                <Quote size={14} />
-                <span className="font-mono text-[10px] uppercase tracking-[0.15em]">Director's Quote</span>
+                <Quote size={12} className="text-amber-400" />
+                <span className="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.12em] sm:tracking-[0.15em]">Director's Quote</span>
               </div>
-              <p className="text-sm sm:text-base leading-relaxed text-white drop-shadow-md font-medium">
+              <p className="text-[11px] sm:text-base leading-relaxed text-white drop-shadow-md font-medium">
                 யாதென அறியாமல் தொட்டு,
                 <br />
                 யாதுமாகி அழிந்து,
@@ -100,24 +100,24 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
         </div>
 
         {/* Bottom row */}
-        <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between w-full mt-12 md:mt-0">
+        <div className="flex flex-col gap-4 sm:gap-6 md:flex-row md:items-end md:justify-between w-full mt-6 sm:mt-8 md:mt-0">
           {/* Left Column - Headline */}
           <div className="flex flex-col items-start">
             <Reveal delay={150}>
-              <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-white">
-                <Sparkles size={12} className="text-white" />
-                <span>Advertisement Director &amp; Filmmaker in Erode</span>
+              <div className="mb-2 inline-flex items-center gap-1.5 rounded-full border border-white/30 glass-badge px-2.5 py-1 sm:px-3.5 sm:py-1.5 font-mono text-[9px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.15em] text-white">
+                <Sparkles size={10} className="text-amber-300" />
+                <span>Advertisement Director &amp; Filmmaker</span>
               </div>
             </Reveal>
 
             <Reveal delay={250}>
-              <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white drop-shadow-xl max-w-2xl leading-tight">
+              <h1 className="text-lg sm:text-3xl md:text-5xl font-bold tracking-tight text-white drop-shadow-xl max-w-2xl leading-snug sm:leading-tight">
                 Darane Shivanganam — Advertisement Director &amp; Filmmaker
               </h1>
             </Reveal>
 
             <Reveal delay={350}>
-              <p className="mt-3 text-white/80 font-mono text-xs sm:text-sm uppercase tracking-[0.15em] drop-shadow-md">
+              <p className="mt-1.5 sm:mt-3 text-white/80 font-mono text-[10px] sm:text-sm uppercase tracking-[0.1em] sm:tracking-[0.15em] drop-shadow-md">
                 Commercial Video Production • Brand Films • Social Media Reels • Storyboard &amp; Script Writing
               </p>
             </Reveal>
@@ -125,9 +125,9 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
 
           {/* Right Column - Glass Contact Card */}
           <Reveal delay={420}>
-            <div className="flex flex-col gap-3 rounded-2xl glass-card p-4 shadow-2xl max-w-sm">
-                <div className="flex items-center gap-4">
-                  <div className="h-24 w-20 rounded-xl overflow-hidden bg-white/10 shadow-inner border border-white/20 shrink-0">
+            <div className="flex flex-col gap-2 rounded-xl sm:rounded-2xl glass-card p-2.5 sm:p-4 shadow-2xl w-full sm:max-w-sm">
+                <div className="flex items-center gap-2.5 sm:gap-3">
+                  <div className="h-14 w-12 sm:h-24 sm:w-20 rounded-lg sm:rounded-xl overflow-hidden bg-white/10 shadow-inner border border-white/20 shrink-0">
                     <img
                       src={imgSrc}
                       onError={() => setImgSrc(PORTRAIT_FALLBACK)}
@@ -138,58 +138,58 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
                       height="96"
                     />
                   </div>
-                  <div className="flex flex-col gap-1 pr-2">
-                    <span className="text-base font-medium text-white">
+                  <div className="flex flex-col gap-0.5 pr-1">
+                    <span className="text-xs sm:text-base font-medium text-white">
                       Contact Darane
                     </span>
-                    <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-white/70">
-                      Aspiring Director & Storyteller
+                    <span className="font-mono text-[8.5px] sm:text-[10px] uppercase tracking-[0.1em] sm:tracking-[0.15em] text-white/70">
+                      Aspiring Director &amp; Storyteller
                     </span>
                   </div>
                 </div>
 
                 {/* Quick Connect Bar */}
-                <div className="flex items-center justify-between gap-1.5 pt-3 border-t border-white/15">
+                <div className="flex items-center justify-between gap-1 pt-1.5 sm:pt-3 border-t border-white/15">
                   <a
                     href="tel:+916380370570"
                     title="Direct Call (+91 6380370570)"
-                    className="p-2 rounded-xl glass-badge hover:bg-sky-500/30 text-sky-300 hover:text-white transition-all cursor-pointer"
+                    className="p-1.5 sm:p-2 rounded-lg sm:rounded-xl glass-badge hover:bg-sky-500/30 text-sky-300 hover:text-white transition-all cursor-pointer active:scale-95"
                   >
-                    <Phone size={15} />
+                    <Phone size={13} />
                   </a>
                   <a
                     href="https://wa.me/916380370570"
                     target="_blank"
                     rel="noopener noreferrer"
                     title="WhatsApp Direct Chat"
-                    className="p-2 rounded-xl glass-badge hover:bg-emerald-500/30 text-emerald-300 hover:text-white transition-all cursor-pointer"
+                    className="p-1.5 sm:p-2 rounded-lg sm:rounded-xl glass-badge hover:bg-emerald-500/30 text-emerald-300 hover:text-white transition-all cursor-pointer active:scale-95"
                   >
-                    <MessageCircle size={15} />
+                    <MessageCircle size={13} />
                   </a>
                   <a
                     href="mailto:daraneshivakumar@gmail.com"
                     title="Email: daraneshivakumar@gmail.com"
-                    className="p-2 rounded-xl glass-badge hover:bg-amber-500/30 text-amber-300 hover:text-white transition-all cursor-pointer"
+                    className="p-1.5 sm:p-2 rounded-lg sm:rounded-xl glass-badge hover:bg-amber-500/30 text-amber-300 hover:text-white transition-all cursor-pointer active:scale-95"
                   >
-                    <Mail size={15} />
+                    <Mail size={13} />
                   </a>
                   <a
                     href="https://www.instagram.com/daraneshiva_creator/"
                     target="_blank"
                     rel="noopener noreferrer"
                     title="Instagram: @daraneshiva_creator"
-                    className="p-2 rounded-xl glass-badge hover:bg-pink-500/30 text-pink-300 hover:text-white transition-all cursor-pointer"
+                    className="p-1.5 sm:p-2 rounded-lg sm:rounded-xl glass-badge hover:bg-pink-500/30 text-pink-300 hover:text-white transition-all cursor-pointer active:scale-95"
                   >
-                    <Instagram size={15} />
+                    <Instagram size={13} />
                   </a>
                   <a
                     href="https://www.linkedin.com/in/darane/"
                     target="_blank"
                     rel="noopener noreferrer"
                     title="LinkedIn: in/darane"
-                    className="p-2 rounded-xl glass-badge hover:bg-blue-500/30 text-blue-300 hover:text-white transition-all cursor-pointer"
+                    className="p-1.5 sm:p-2 rounded-lg sm:rounded-xl glass-badge hover:bg-blue-500/30 text-blue-300 hover:text-white transition-all cursor-pointer active:scale-95"
                   >
-                    <Linkedin size={15} />
+                    <Linkedin size={13} />
                   </a>
                 </div>
               </div>
@@ -255,7 +255,7 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
                       placeholder="e.g. Director / Producer Name"
                       value={bookingName}
                       onChange={(e) => setBookingName(e.target.value)}
-                      className="w-full rounded-xl glass-input px-4 py-3 text-sm text-white placeholder-white/40"
+                      className="w-full rounded-xl glass-input px-4 py-3.5 text-base sm:text-sm text-white placeholder-white/40"
                     />
                   </div>
 
@@ -269,7 +269,7 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
                       placeholder="e.g. +91 9876543210"
                       value={bookingPhone}
                       onChange={(e) => setBookingPhone(e.target.value)}
-                      className="w-full rounded-xl glass-input px-4 py-3 text-sm text-white placeholder-white/40"
+                      className="w-full rounded-xl glass-input px-4 py-3.5 text-base sm:text-sm text-white placeholder-white/40"
                     />
                   </div>
 

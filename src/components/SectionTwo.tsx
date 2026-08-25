@@ -11,31 +11,31 @@ export const SectionTwo: React.FC<SectionTwoProps> = ({ onOpenConsultation }) =>
 
   return (
     <>
-      <div className="relative z-10 w-full pt-20 sm:pt-24 pb-16 px-5 sm:px-8 md:px-12 flex flex-col justify-between max-w-7xl mx-auto min-h-screen">
+      <div className="relative z-10 w-full pt-16 sm:pt-20 md:pt-24 pb-8 sm:pb-12 px-4 sm:px-8 md:px-12 flex flex-col justify-between max-w-7xl mx-auto min-h-screen">
         {/* Top row */}
-        <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between w-full">
+        <div className="flex flex-col gap-3.5 sm:gap-8 sm:flex-row sm:items-start sm:justify-between w-full">
           {/* Left - Glass Badge */}
           <Reveal delay={120}>
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/30 glass-badge px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.15em] text-white">
-              <Compass size={13} />
-              <span>About & Journey</span>
+            <div className="inline-flex items-center gap-1.5 rounded-full border border-white/30 glass-badge px-2.5 py-1 sm:px-3.5 sm:py-1.5 font-mono text-[9px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.15em] text-white">
+              <Compass size={11} className="text-amber-300" />
+              <span>About &amp; Journey</span>
             </div>
           </Reveal>
 
           {/* Right - Copy */}
           <Reveal delay={220}>
-            <p className="max-w-sm text-lg sm:text-xl leading-relaxed text-white drop-shadow-md sm:text-right">
+            <p className="max-w-sm text-xs sm:text-xl leading-relaxed text-white drop-shadow-md sm:text-right font-light italic">
               "A director doesn't just record reality; they construct a heightened universe where every shot carries intention."
             </p>
           </Reveal>
         </div>
 
         {/* Bottom area */}
-        <div className="flex-1 justify-end flex flex-col gap-12 md:flex-row md:items-end md:justify-between gap-12 md:gap-16 mt-8 w-full">
+        <div className="flex-1 justify-end flex flex-col gap-6 sm:gap-12 md:flex-row md:items-end md:justify-between md:gap-16 mt-6 sm:mt-8 w-full">
           {/* Left Column */}
           <div className="max-w-xl flex flex-col items-start">
             <Reveal delay={180}>
-              <h2 className="text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.05] tracking-tight text-white drop-shadow-lg">
+              <h2 className="text-2xl sm:text-5xl lg:text-7xl font-normal leading-[1.1] sm:leading-[1.05] tracking-tight text-white drop-shadow-lg">
                 About Darane's
                 <br />
                 Journey.
@@ -43,42 +43,41 @@ export const SectionTwo: React.FC<SectionTwoProps> = ({ onOpenConsultation }) =>
             </Reveal>
 
             <Reveal delay={320}>
-              <p className="mt-6 max-w-md text-sm sm:text-base text-white/80 drop-shadow-md leading-relaxed">
+              <p className="mt-3 sm:mt-6 max-w-md text-xs sm:text-base text-white/80 drop-shadow-md leading-relaxed">
                 Driven by video editing, scriptwriting, a research-oriented mindset, and an appetite for travel and rapid learning—Darane ultimately sees cinema and film direction as his ultimate passion and lifelong calling.
               </p>
             </Reveal>
 
             <Reveal delay={420}>
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="mt-4 sm:mt-8 flex flex-wrap gap-3">
                 <button
                   onClick={() => setShowDemo(true)}
-                  className="rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-medium text-black hover:bg-white/85 flex items-center gap-2 transition-all duration-300 cursor-pointer shadow-lg"
+                  className="rounded-full bg-white px-4 py-2 sm:px-5 sm:py-2.5 text-xs sm:text-sm font-medium text-black hover:bg-white/85 flex items-center gap-2 transition-all duration-300 cursor-pointer shadow-lg active:scale-95"
                 >
-                  <Play size={14} fill="black" />
+                  <Play size={13} fill="black" />
                   <span>Watch Pre-vis Reel</span>
-                  <ChevronRight size={14} />
+                  <ChevronRight size={13} />
                 </button>
-
               </div>
             </Reveal>
           </div>
 
           {/* Right - Frosted Scrollable Journey Story Panel */}
           <Reveal delay={300}>
-            <div className="w-full max-w-lg rounded-3xl glass-panel p-5 sm:p-6 shadow-2xl relative overflow-hidden flex flex-col h-[400px] border border-white/20 bg-black/40 backdrop-blur-md">
+            <div className="w-full max-w-lg rounded-2xl sm:rounded-3xl glass-panel p-4 sm:p-6 shadow-2xl relative overflow-hidden flex flex-col h-[320px] sm:h-[400px] border border-white/20 bg-black/40 backdrop-blur-md">
               {/* Header */}
-              <div className="pb-3 border-b border-white/15 font-mono text-[11px] uppercase tracking-[0.2em] text-amber-300 font-extrabold flex items-center justify-between shrink-0">
-                <div className="flex items-center gap-2">
-                  <Sparkles size={14} className="text-amber-400" />
+              <div className="pb-2.5 sm:pb-3 border-b border-white/15 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-amber-300 font-extrabold flex items-center justify-between shrink-0">
+                <div className="flex items-center gap-1.5 sm:gap-2">
+                  <Sparkles size={13} className="text-amber-400" />
                   <span># My Journey</span>
                 </div>
-                <span className="text-[10px] text-white/50 font-normal lowercase tracking-normal">
+                <span className="text-[9px] sm:text-[10px] text-white/50 font-normal lowercase tracking-normal">
                   scroll to read ↓
                 </span>
               </div>
 
               {/* Scrollable Story Text */}
-              <div className="flex-1 overflow-y-auto custom-scrollbar pr-2 pt-4 space-y-4 text-xs sm:text-sm text-white/85 leading-relaxed font-sans">
+              <div className="flex-1 overflow-y-auto custom-scrollbar pr-2 pt-3 sm:pt-4 space-y-3 sm:space-y-4 text-xs sm:text-sm text-white/85 leading-relaxed font-sans">
                 <p className="font-semibold text-white/90">
                   My journey into filmmaking didn't begin behind a camera—it began with a question.
                 </p>

@@ -13,7 +13,9 @@ export const ScrollVideo: React.FC = () => {
   const targetProgressRef = useRef(0);
   const bitmapsRef = useRef<ImageBitmap[]>([]);
   const durationRef = useRef(0);
-  const totalFramesCount = 100; // 100 high-res frames for silky smooth scrubbing
+  const lastDrawnFrameIndexRef = useRef<number>(-1);
+  const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
+  const totalFramesCount = isMobile ? 35 : 70; // Optimized frame count for fast loading and silky scrolling
 
   // Helper to calculate target scroll progress (0 to 1) based on section boundaries
   const sectionIds = ['landing', 'about', 'resume', 'upcoming', 'contact'];
@@ -263,22 +265,29 @@ export const ScrollVideo: React.FC = () => {
         const targetFrame = target * maxIndex;
         const diff = targetFrame - currentFrameRef.current;
 
-        // Proportional step capped to max 1.2 frames per render tick to ensure sequential frame-by-frame movement
-        const step = Math.sign(diff) * Math.min(Math.abs(diff * 0.2), 1.2);
-        currentFrameRef.current += step;
+        if (Math.abs(diff) > 0.05) {
+          // Proportional step capped to max 1.5 frames per render tick for responsive transitions
+          const step = Math.sign(diff) * Math.min(Math.abs(diff * 0.25), 1.5);
+          currentFrameRef.current += step;
+        } else {
+          currentFrameRef.current = targetFrame;
+        }
 
         const frameIndex = Math.min(
           Math.max(0, Math.round(currentFrameRef.current)),
           maxIndex
         );
 
-        const bitmap = bitmaps[frameIndex];
-        if (bitmap) {
-          drawSourceOnCanvas(bitmap);
+        if (frameIndex !== lastDrawnFrameIndexRef.current) {
+          const bitmap = bitmaps[frameIndex];
+          if (bitmap) {
+            drawSourceOnCanvas(bitmap);
+            lastDrawnFrameIndexRef.current = frameIndex;
+          }
         }
       } else if (videoRef.current) {
         // Direct video sync before bitmap cache is populated
-        const smoothed = smoothedProgressRef.current + (target - smoothedProgressRef.current) * 0.12;
+        const smoothed = smoothedProgressRef.current + (target - smoothedProgressRef.current) * 0.15;
         smoothedProgressRef.current = smoothed;
 
         const video = videoRef.current;
@@ -335,8 +344,9 @@ export const ScrollVideo: React.FC = () => {
         }`}
       />
 
-      {/* Clean cinematic subtle vignette */}
-      <div className="absolute inset-0 bg-black/20 pointer-events-none" />
+      {/* Clean cinematic subtle vignette & warm ambient background tint */}
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0a]/75 via-[#0a0a0a]/40 to-[#0a0a0a]/80 pointer-events-none" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-amber-500/10 via-transparent to-transparent pointer-events-none" />
     </div>
   );
 };
