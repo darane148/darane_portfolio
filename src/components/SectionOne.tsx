@@ -112,13 +112,13 @@ export const SectionOne: React.FC<SectionOneProps> = ({ onOpenConsultation }) =>
 
             <Reveal delay={250}>
               <h1 className="text-lg sm:text-3xl md:text-5xl font-bold tracking-tight text-white drop-shadow-xl max-w-2xl leading-snug sm:leading-tight">
-                Darane Shivanganam — Advertisement Director &amp; Filmmaker
+                Darane Shivanganam — Advertisement Director &amp; Filmmaker in Erode
               </h1>
             </Reveal>
 
             <Reveal delay={350}>
               <p className="mt-1.5 sm:mt-3 text-white/80 font-mono text-[10px] sm:text-sm uppercase tracking-[0.1em] sm:tracking-[0.15em] drop-shadow-md">
-                Commercial Video Production • Brand Films • Social Media Reels • Storyboard &amp; Script Writing
+                Commercial Video Production • Brand Films • Digital Media &amp; Storytelling • Erode, Tamil Nadu
               </p>
             </Reveal>
           </div>
